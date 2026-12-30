@@ -14,8 +14,8 @@
 Which app opens this file, whether this certificate is good, whether there is a network, which devices there
 are. This repository is for the frameworks that answer such questions, and for the services behind them.
 
-The parts are put together, and the version of each is pinned, in a repository of GalapagOS that is not
-public yet.
+[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS) is where the parts are put together and the
+version of each is pinned.
 
 ## Status
 
